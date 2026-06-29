@@ -1,0 +1,10 @@
+.layout{
+    background:#fafafa;
+    min-height:100vh;
+}
+
+.layout-container{
+    max-width:900px;
+    margin:auto;
+    padding:30px 20px;
+}
